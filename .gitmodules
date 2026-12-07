@@ -1,0 +1,3 @@
+[submodule "external/WolfCrypto"]
+	path = external/WolfCrypto
+	url = https://github.com/wolfSSL/wolfssl.git

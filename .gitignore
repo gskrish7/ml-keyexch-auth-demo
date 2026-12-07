@@ -1,0 +1,9 @@
+/build/
+/keys/
+/work/
+/test/work/
+*.pem
+*.der
+*.csr
+*.sig
+*.secret
